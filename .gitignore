@@ -1,0 +1,63 @@
+# MetaTrader files
+*.ex4
+*.log
+*.set
+*.hst
+*.fxt
+*.tpl
+*.htm
+*.gif
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Personal configuration files
+config.mqh
+secrets.mqh
+
+# MT4 specific
+/MQL4/Experts/Advisors/
+/MQL4/Include/
+/MQL4/Indicators/
+/MQL4/Libraries/
+/MQL4/Scripts/

@@ -1,0 +1,29 @@
+# Signal Format Examples
+## Basic Buy Signal
+Buy 1.1000/1.1010 SL: 1.0990 1: 1.1020 2: 1.1030 3: 1.1040
+
+## Basic Sell Signal
+Sell 1.1010/1.1000 SL: 1.1020 1: 1.0990 2: 1.0980 3: 1.0970
+
+## Gold Buy Signal
+Buy 2050.00/2052.00 SL: 2045.00 1: 2055.00 2: 2060.00 3: 2065.00
+
+## Gold Sell Signal
+Sell 2052.00/2050.00 SL: 2057.00 1: 2045.00 2: 2040.00 3: 2035.00
+
+## Variations (All Supported)
+BUY 1.1000/1.1010 SL:1.0990 1:1.1020 2:1.1030 3:1.1040
+SELL 1.1010/1.1000 SL:1.1020 1:1.0990 2:1.0980 3:1.0970
+
+# Format Rules:
+# - Must contain "Buy" or "Sell" (case insensitive)
+# - Entry range: two numbers separated by "/"
+# - Stop Loss: "SL" followed by ":" and price
+# - Take Profits: "1", "2", "3" followed by ":" and price
+# - Spaces around colons are optional
+# - Can use decimal points for precision
+
+# Invalid Examples:
+# - Missing SL: Buy 1.1000/1.1010 1: 1.1020 2: 1.1030 3: 1.1040
+# - Missing entry range: Buy 1.1000 SL: 1.0990 1: 1.1020 2: 1.1030 3: 1.1040
+# - Wrong keywords: Purchase 1.1000/1.1010 SL: 1.0990 1: 1.1020 2: 1.1030 3: 1.1040
